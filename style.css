@@ -1,0 +1,41 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar container */
+.nav {
+  background-color: #333;
+  padding: 10px 20px;
+}
+
+/* Remove list styling */
+.nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: flex-end; /* move links to the right */
+  gap: 20px; /* space between links */
+}
+
+/* Navbar list items */
+.nav li {
+  display: inline;
+}
+
+/* Navbar links */
+.nav a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  padding: 8px 12px;
+  transition: background 0.3s, color 0.3s;
+  border-radius: 5px;
+}
+
+/* Hover effect */
+.nav a:hover {
+  background-color: #575757;
+  color: #ffd700; /* gold highlight on hover */
+}
